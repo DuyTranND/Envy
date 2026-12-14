@@ -1,0 +1,621 @@
+# Vietnamese for every line of the 70 COERLL dialogues, translated by Claude.
+# "#n | scene" starts a dialogue; then one line per spoken line:
+#     Vietnamese | corrected American English (only where the published line needed it)
+#1
+Chào bạn!
+Chào bạn!
+#2
+Bạn khỏe không?
+Mình khỏe. | I'm fine.
+Bạn có bận không?
+Mình không bận. | I'm not busy.
+#3
+Bố mẹ bạn khỏe không?
+Bố mẹ mình đều khỏe.
+Hai bác có bận không?
+Bố mình rất bận, mẹ mình thì không. Bố mẹ bạn có bận không?
+Bố mẹ mình đều không bận.
+#4
+Mẹ bạn khỏe không?
+Mẹ mình khỏe. Còn mẹ bạn thì sao? | She's fine. How about your mother?
+Mẹ mình cũng khỏe. | She's fine, too.
+#5
+Anh trai và em trai bạn khỏe không? | How are your older and younger brothers?
+Họ đều khỏe. Còn anh trai và em trai bạn thì sao? | They are both fine. How about your older and younger brothers?
+Họ cũng đều khỏe.
+Họ có bận không?
+Họ đều rất bận. | They are both very busy.
+#6
+Xin hỏi, bạn họ gì?
+Mình họ Tạ, còn bạn? | My last name is Xie. How about yours?
+Chào cô Tạ. Tôi cũng họ Tạ.
+#7
+Bố mẹ bạn khỏe không?
+Bố mẹ mình đều khỏe, cảm ơn bạn. Bố mẹ mình cũng gửi lời hỏi thăm bạn.
+Cho mình gửi lời cảm ơn hai bác nhé. | Please thank them for me.
+#8
+Bạn có chị em gái không? Có mấy người?
+Mình không có chị gái, có một em gái. Còn bạn? | I don't have any older sisters; I have one younger sister. How about you?
+Mình có một chị gái, không có em gái. Bạn có anh em trai không? | I have one older sister; I don't have any younger sisters. Do you have any brothers?
+Không có. Còn bạn?
+Mình cũng không có anh trai, mình có một em trai. | I don't have any older brothers, either. I have one younger brother.
+#9
+Xin hỏi, cô họ gì? | May I ask your last name?
+Tôi họ Vương, tên là Vương Quý Nhất.
+Chào cô Vương.
+Cứ gọi tôi là Quý Nhất nhé. Còn anh họ gì? | Please call me Guiyi, OK? May I ask your last name?
+Tôi họ Lý.
+#10
+Các anh trai của bạn có mấy con? | How many children do your older brothers have?
+Anh cả mình có một con gái, anh hai chưa có con. Anh trai bạn có con chưa? | My oldest brother has a daughter; my second oldest brother doesn't have any children yet. Does your older brother have children?
+Mình có một chị gái, không có anh trai. Chị ấy có một cậu con trai. | I have an older sister; I don't have any older brothers. She has a boy.
+#11
+Bạn có bạn trai chưa?
+Chưa có. Còn bạn?
+Mình cũng chưa có.
+#12
+Đây là ai? Bạn gái của bạn à? | Who is this? Is she your girlfriend?
+Không phải, đó là chị gái mình.
+Bạn có ảnh của bạn gái không? | Do you have a picture of your girlfriend?
+Có một tấm. … Đây là mình, đây là bạn gái mình. | I have one. … This is me; this is my girlfriend.
+Còn người này?
+Bạn gái mình là giáo viên, cô bé đó là học sinh của cô ấy.
+#13
+Đây là ảnh của ai? Của bạn gái bạn à?
+Không phải, đây là bạn gái của anh Vương.
+Anh Vương? Anh Vương là ai?
+Anh ấy là thầy giáo của anh trai mình, bạn gái anh ấy cũng là cô giáo của anh trai mình.
+#14
+Đây là xe của ai? Của bạn à?
+Không phải, đó là xe của bố mình, mình không có xe.
+Xe của bố bạn là xe Mỹ à?
+Ừ, xe của mẹ mình cũng là xe Mỹ. Bố mẹ bạn có xe không?
+Có, xe của bố mẹ mình cũng đều là xe Mỹ. | Yes. Both of their cars are American, too.
+#15
+Em là sinh viên à?
+Vâng, em là sinh viên. Anh cũng là sinh viên ạ?
+Không, tôi là giáo viên. Tôi họ Vương.
+Em chào thầy Vương.
+Chào em. Em học gì?
+Em học tiếng Trung.
+Thế à? Giáo viên tiếng Trung của em họ gì? | Really? What is your Chinese teacher's last name?
+Thầy ấy họ Tạ.
+À! Thầy Tạ là bạn thân của tôi. | Ah! Teacher Xie is a good friend of mine.
+#16
+Nhà bạn có mấy chiếc xe?
+Hai chiếc, bố mình có một chiếc, mình cũng có một chiếc. | Two. My father has one, and I have one, too.
+Mẹ bạn không có xe à? | Doesn't your mother have a car?
+Không có, em trai mình cũng không có xe.
+Xe của bạn là xe nước nào? | What country is your car from?
+Xe mình là xe Nhật, xe bố mình là xe Mỹ. | My car is Japanese. My father's is American.
+#17
+Người này là ai?
+Là anh trai mình.
+Ồ! Anh trai bạn cao thật. Còn đây là ai?
+Đó cũng là anh trai mình.
+Thế à? Bạn có mấy anh trai? | Really? How many older brothers do you have?
+Hai người; một người là bác sĩ, một người là luật sư. | Two. One is a doctor, and one is a lawyer.
+Người nào là bác sĩ? | Which one is the doctor?
+Người này, đó là anh cả mình, còn đây là anh hai. | This one. He's my oldest brother. This one is my second oldest brother.
+#18
+Anh Cao, anh có mấy người con?
+Bốn đứa; tôi có ba con gái và một con trai. | Four. I have three daughters and one son.
+Con trai anh tên là gì?
+Cháu tên là Cao Đại Trung.
+Cháu làm công việc gì? | What kind of work does he do?
+Cháu vẫn còn là sinh viên, chưa đi làm. | He's still a college student; he doesn't have a job.
+#19
+Ở đây có hai chiếc xe, chiếc nào là của bạn?
+Cả hai chiếc đó đều không phải của mình, xe mình là xe Nhật. | Neither of those two cars is mine. My car is a Japanese car.
+Thế xe của bạn ở đâu?
+Ở đằng kia! Đằng kia có một chiếc xe Nhật, đó là xe của mình.
+#20
+Cô Bạch, cô có bạn trai chưa?
+Có rồi.
+Cô có ảnh của anh ấy không? | Do you have any pictures of him?
+Có, ở đây có bảy, tám tấm ảnh của anh ấy. … Đây là bạn trai tôi, mấy người này là người nhà anh ấy. | Yes. There are seven or eight pictures of him here. … This is my boyfriend, and these people are his family.
+Bạn trai cô là người nước ngoài à?
+Anh ấy là người Mỹ, nhà anh ấy ở New York. | He's American. His home is in New York.
+Anh ấy có tên tiếng Trung không?
+Có, tên tiếng Trung của anh ấy là Trương Văn Sinh.
+#21
+Nhà bạn ở đâu?
+Nhà mình có sáu người, bố mẹ mình ở nước ngoài, các anh và chị gái mình đều ở Bắc Kinh. | There are six people in my family. My parents are abroad. My older brothers and older sister are all in Beijing.
+Các anh và chị gái bạn làm công việc gì?
+Hai anh trai mình đều là sinh viên Đại học Bắc Kinh; chị gái mình là giáo viên ở đó. | Both of my older brothers are students at Peking University. My older sister is a teacher there.
+#22 | Một thư ký chào người mới ngày đầu đi làm.
+Chào anh! Xin hỏi anh họ gì? | Hello! May I ask your last name?
+Tôi họ Vương.
+Anh Vương, tôi họ Lý.
+Chào cô Lý! | Hello, Miss Li!
+#23 | Một giáo viên chào hai học sinh.
+Chào em! Em tên là gì?
+Em tên là Lý Tiểu Bằng ạ.
+Còn em?
+Em cũng họ Lý ạ. Em tên là Lý Quý. | My last name is also Li. My name is Gui Li.
+#24 | Một sinh viên mới đến bàn đăng ký. Một người đàn ông ngồi sau bàn.
+Chào em! Em họ gì?
+Em họ Vương ạ.
+Em tên là Vương Danh Hữu phải không? | Is your name Mingyou Wang?
+Em không phải Vương Danh Hữu, em tên là Vương Quý Bằng ạ.
+Ồ… được rồi! | Oh… OK!
+Xin hỏi anh họ gì ạ? | May I ask your last name?
+Tôi cũng họ Vương.
+Chào anh Vương ạ! | Hello, Mr. Wang!
+Tôi là thầy của em, hãy gọi tôi là thầy Vương.
+#25 | Ở một bữa tiệc
+Chào cô, cô họ gì?
+Tôi họ Lý.
+Cô Lý, tôi họ Vương.
+Chào anh Vương!
+Tôi tên là Vương Quý, bạn bè đều gọi tôi là Tiểu Vương. | My name is Gui Wang. All of my friends call me Little Wang.
+Tôi cũng gọi anh là Tiểu Vương nhé?
+Được! Thế tôi gọi cô là gì? Gọi là cô Lý à? | OK! What should I call you? Should I call you Miss Li?
+Tôi tên là Lý Hữu Hữu, cứ gọi tôi là Hữu Hữu.
+#26 | Ở văn phòng, anh Vương thấy đồng nghiệp là anh Lý đang ngồi đọc tiểu thuyết ở bàn làm việc.
+Anh Lý, anh không bận à? | Aren't you busy, Mr. Li?
+Không bận. Còn anh? | No, I'm not. How about you?
+Tôi bận lắm. | I'm very busy.
+#27
+Xin hỏi, có phải chị họ Lý không? | Excuse me, is your last name Li?
+Tôi không phải họ Lý, tôi họ Vương.
+Chị Vương, chị là giáo viên à? | Ms. Wang, are you a teacher?
+Tôi không phải giáo viên, tôi là sinh viên. Còn anh?
+Tôi là giáo viên, tôi cũng họ Vương. Hãy gọi tôi là thầy Vương.
+#28 | Ở buổi gặp mặt để giáo viên và học sinh cũ, mới làm quen với nhau
+Lý Danh Trung, cho tôi hỏi, anh là người Trung Quốc à?
+Tôi không phải Lý Danh Trung, tôi cũng không phải người Trung Quốc.
+Xin lỗi, anh tên là gì?
+Tôi tên là Vương Tiểu Kinh.
+A! Anh là thầy Vương. Anh khỏe không? Tôi cũng là giáo viên, tôi họ Lý.
+Chào thầy Lý! | Hello, Teacher Li!
+#29 | Một người đàn ông và một phụ nữ sắp vào đại sứ quán Trung Quốc dự tiệc chiêu đãi.
+Thưa anh, xin hỏi anh có phải người Trung Quốc không? | Sir, may I ask if you are Chinese?
+Tôi không phải người Trung Quốc.
+Còn bạn của anh?
+Cô ấy cũng không phải người Trung Quốc.
+Lý Hữu Sinh là tên Trung Quốc mà, anh không phải Lý Hữu Sinh à?
+Tôi là người Mỹ, tôi tên là Lee Johnson. | I'm American. My name is Lee Johnson.
+#30
+Xin hỏi, bạn là sinh viên Trung Quốc à?
+Phải, bạn cũng là sinh viên Trung Quốc à?
+Mình cũng vậy. Mình tên là Vương Quốc Bằng.
+A! Mình cũng họ Vương. Mình tên là Vương Quý.
+Mình gọi bạn là Tiểu Vương, bạn gọi mình là Lão Vương nhé? | I'll call you Little Wang, and you call me Old Wang, OK?
+Được.
+#31
+Cái gì đây?
+Đây là ảnh bạn trai mình.
+Bạn trai bạn là người Mỹ à? | Is your boyfriend American?
+Bố anh ấy là người Mỹ, mẹ anh ấy là người Trung Quốc. | His father is American; his mother is Chinese.
+Anh ấy có tên tiếng Trung không?
+Bố anh ấy không có tên tiếng Trung, mẹ anh ấy họ Cao, tên tiếng Trung của anh ấy là Cao Hữu Sinh. | His father doesn't have a Chinese name; his mother's last name is Gao. His Chinese name is Yousheng Gao.
+#32 | Vương cho Lý xem mấy tấm ảnh.
+Đây là ai?
+Đây là chị gái mình.
+Đây cũng là chị gái bạn à? | Is this also your older sister?
+Không phải, đó là con gái của chị mình.
+Chị gái bạn có con trai không? | Does your older sister have a son?
+Chị ấy có một con gái và một con trai.
+#33 | Vương xem ảnh gia đình của Lý.
+Người này là ai?
+Đó là bố mình.
+Còn người này?
+Đó là anh trai mình.
+Đây là mẹ bạn à?
+Không phải, đó là chị gái của bố mình.
+#34 | Vương nhìn tấm ảnh lồng khung trên bàn của Lý.
+Năm người này là ai?
+Đây là bố mình, đây là mẹ mình, ba người này là anh trai mình.
+Đây là anh cả của bạn à? | Is this your oldest brother?
+Không phải, đó là anh hai mình. | No, that's my second oldest brother.
+#35
+Em tên là gì?
+Em tên là Vincent Lee ạ.
+Em không có tên tiếng Trung à?
+Có ạ, em có hai tên tiếng Trung, một tên là Lý Văn Sinh, một tên là Văn Thắng Lợi. | Yes. I have two Chinese names. One is Wensheng Li, and the other is Shengli Wen.
+À, hai tên này đều rất hay. | Ah! Both of these names are very good.
+Em cảm ơn ạ! Xin hỏi thầy họ gì ạ? | Thank you! May I ask your last name, please?
+Tôi họ Vương, tôi là thầy của em, hãy gọi tôi là thầy Vương.
+#36
+Cái gì đây?
+Đây là ảnh gia đình mình.
+Một, hai, ba, bốn, năm, sáu, nhà bạn có sáu người à? | One, two, three, four, five, six. Are there six people in your family?
+Nhà mình có năm người. Người này là bạn trai của chị gái mình. | There are five people in my family. This one is my older sister's boyfriend.
+Ừm, bạn trai của chị bạn cao và trắng thật, anh ấy là người nước nào? | Mmm, your older sister's boyfriend is tall and fair. What country is he from?
+Anh ấy là người Anh. | He's from the UK.
+#37
+Bạn có chị em gái không?
+Có, mình có hai chị gái và một em gái. Còn bạn?
+Mình cũng có hai chị gái, không có em gái.
+Bạn có ảnh của các chị không? | Do you have any pictures of your older sisters?
+Có. … Đây là chị cả mình, đây là chị hai mình. | Yes. … This is my oldest sister, and this is my second oldest sister.
+Cái gì? Đây là chị cả của bạn á? Chị ấy là bạn gái của anh trai mình. | What? This is your oldest sister? She's my older brother's girlfriend.
+#38
+Bố mẹ bạn làm công việc gì? | What kind of work do your parents do?
+Bố mình là bác sĩ, mẹ mình không đi làm. | My father is a doctor. My mother doesn't have a job.
+Thế à? Bố mình cũng là bác sĩ. | Really? My father is also a doctor.
+Mẹ bạn có đi làm không?
+Có. Mẹ mình là giáo viên tiếng Anh ở Đại học Bắc Kinh. | Yes, she does. She teaches English at Peking University.
+#39
+Xin hỏi, bạn là giáo viên của trường đại học này à? | Excuse me. Are you a teacher at this university?
+Không phải, mình là sinh viên. Còn bạn?
+Mình cũng là sinh viên. Bạn tên là gì?
+Mình tên là Lý Hữu Sinh.
+#40
+Bạn có anh em trai không?
+Mình có hai anh trai, không có em trai.
+Các anh bạn đều là sinh viên đại học à?
+Các anh mình đều là luật sư.
+Thế à? Mình có hai em trai, các em ấy cũng đều là luật sư. | Really? I have two younger brothers. Both of them are lawyers, too.
+#41 | Hai sinh viên đại học đang nói chuyện.
+Bạn là sinh viên trường đại học nào?
+Mình là sinh viên Đại học Texas.
+Thế à? Mình cũng là sinh viên Đại học Texas. Bạn học gì? | Really? I also go to UT. What do you study?
+Mình học tiếng Trung. Còn bạn?
+Mình cũng học tiếng Trung. Giáo viên tiếng Trung của bạn họ gì?
+Bọn mình có hai giáo viên, một người họ Cao, một người họ Tạ. | We have two teachers. One's last name is Gao, and the other's is Xie.
+Họ đều là người Trung Quốc à?
+Thầy Cao là người Mỹ, tiếng Trung của thầy rất kém. | Teacher Gao is American. His Chinese is very bad.
+#42
+Chào Tiểu Lý!
+A! Lão Vương, là anh à! | Ah! Old Wang, it's you!
+Tối mai cậu có bận gì không? | Are you doing anything tomorrow evening?
+Không. Mấy ngày nay em đều không bận. | No. I'm not busy these days.
+Thế anh mời cậu ăn tối, được không? | Then I'll treat you to dinner. How does that sound?
+Tuyệt quá! Ngày mai mấy giờ? Ở đâu?
+Bảy giờ tối, ở nhà anh. | 7:00 p.m., at my house.
+Được! Hẹn gặp anh bảy giờ tối mai. | OK! See you at 7:00 tomorrow evening.
+#43
+Bạn có quen cô Vương không?
+Cô Vương? Cô Vương nào?
+Vương Tiểu Anh, bạn học của bạn ấy. Bạn không quen cô ấy à?
+À! Mình có quen. Sao bạn lại hỏi mình có quen cô ấy không? | Ah, I do know her. Why did you ask me if I knew her?
+Vì cô ấy với em gái mình là bạn học đại học, em gái mình gửi lời hỏi thăm cô ấy. | Because she and my younger sister were college classmates, and my sister sends her regards.
+Ừm, em gái bạn cũng là sinh viên Đại học Texas à? Mình có quen em ấy không? | Mmm, is your younger sister also a student at UT? Do I know her?
+Bạn không quen em ấy đâu. Em ấy với cô Vương đều là sinh viên Đại học New York. Cô Vương bây giờ là sinh viên Đại học Texas, nhưng năm 2008 cô ấy là sinh viên Đại học New York. | You don't know her. She and Miss Wang both went to NYU. Miss Wang is a UT student now, but in 2008 she was a student at NYU.
+#44
+Sinh nhật em là ngày nào? | When is your birthday?
+Ngày 16 tháng 7.
+Ngày 16 tháng 7! Hôm nay là thứ Hai, ngày 13 tháng 7, vậy sinh nhật em là thứ Năm tuần này. Tối hôm đó anh rảnh, anh mời em đi ăn tối nhé? | July 16! Today is Monday, July 13, so your birthday is this Thursday. I'm free that evening. How about I take you out to dinner?
+Cảm ơn anh! Nhưng tối hôm đó em bận lắm, vì thứ Sáu em có một bài thi lớn.
+Năm nay em bao nhiêu tuổi? | How old are you turning this year?
+Năm nay em hai mươi tuổi. | I'm turning 20 this year.
+Ồ! Sinh nhật hai mươi tuổi là sinh nhật quan trọng đấy. Em ở New York một mình, người nhà đều không ở đây. … Ừm, tối thứ Sáu anh cũng rảnh, tối thứ Sáu anh mời em nhé? | Ah! Your 20th birthday is a big one. You're alone in New York, and none of your family is here. … Mmm, I'm also free Friday evening. How about I treat you then?
+Ôi! Cảm ơn anh, anh tốt quá! | Oh! Thank you. You're so nice!
+Có gì đâu! Mấy giờ mình gặp nhau? | You're welcome! What time should we meet?
+Bảy giờ mười lăm được không anh?
+Được. Hẹn gặp em bảy giờ mười lăm tối thứ Sáu. | OK. See you at 7:15 Friday evening.
+Tạm biệt anh.
+Tạm biệt em.
+#45
+Mấy người này là ai? | Who are these people?
+Đây là con gái tôi, hai đứa này là con trai tôi.
+Chị có ba người con à?
+Tôi có bốn đứa. Tôi còn một con trai nữa, bây giờ cháu ở nước ngoài. | I have four. I have another son. He's abroad right now.
+#46
+Anh có yêu em không?
+Có chứ!
+Thế tối thứ Sáu anh mời em với em gái em đi ăn tối nhé? Hôm đó là sinh nhật nó, nhưng tháng này bố mẹ em không ở nhà, hôm đó không có ai đưa nó đi ăn cả. | Then can you take my sister and me out to dinner Friday evening? It's her birthday that day, but my parents aren't home this month, so nobody is taking her out to eat.
+Em ấy không có bạn trai à? Năm nay em ấy bao nhiêu tuổi? | Doesn't she have a boyfriend? How old is she?
+Năm nay nó mười bảy tuổi, chưa có bạn trai. | She's 17. She doesn't have a boyfriend yet.
+Được! Anh mời em ấy, mời cả em nữa.
+Ôi! Cảm ơn anh nhiều lắm! | Oh! Thank you so much!
+Có gì đâu. Hai em thích ăn món nước nào? Món Trung Quốc hay món Mỹ? | You're welcome. What kind of food do you two like? Chinese or American?
+Món Trung Quốc, món Mỹ em đều thích, nhưng em gái em không thích món Trung Quốc. | I like both Chinese and American food, but my sister doesn't like Chinese food.
+Thế chúng mình ăn món Pháp nhé? | Then how about French food?
+Ba người ăn món Pháp! Đắt quá! | French food for three people! That's too expensive!
+Thế chúng mình ăn món Nhật nhé? Món Nhật không đắt lắm. | Then how about Japanese food? It's not too expensive.
+Tuyệt quá! Em với em gái em đều rất thích ăn món Nhật. | Great! My sister and I both love Japanese food.
+#47
+Anh Cao, chị gái em ở đằng kia. Hai người có quen nhau không? | Mr. Gao, my older sister is over there. Do you two know each other?
+Anh biết cô ấy, nhưng cô ấy không biết anh.
+Ồ, thế à? Sao anh biết chị ấy mà chị ấy lại không biết anh? | Oh, really? Why do you know her when she doesn't know you?
+Vì cô ấy là bạn gái của anh trai anh, nhà anh có mấy tấm ảnh của hai người họ. | Because she's my older brother's girlfriend. There are several photos of them at my house.
+Nhưng bạn trai của chị em không phải họ Cao, anh ấy họ Vương.
+Thế à? Vậy thì chị gái em có hai bạn trai rồi. | Really? Then your sister has two boyfriends.
+#48
+Năm 2012 có 365 ngày hay 366 ngày?
+Sao bạn hỏi mình mà không hỏi anh ấy? Hỏi anh ấy đi, anh ấy là giáo viên. | Why are you asking me and not him? Ask him. He's a teacher.
+Được! Vậy tôi hỏi anh nhé, tháng Hai năm nay có mấy ngày?
+Có hai mươi tám ngày. Sao bạn lại hỏi tôi chuyện này? | It has 28 days. Why are you asking me this?
+Vì sinh nhật tôi là ngày 29 tháng 2.
+À! Vậy năm nay bạn không có sinh nhật rồi.
+#49
+Tiểu Cao, cậu đi đâu đấy?
+Mình đến nhà bạn gái.
+Cậu đến đó làm gì?
+Mình đến đó ăn tối. Hôm nay cô ấy mời mấy người bạn đến ăn cơm. | I'm going there for dinner. She's invited a few friends over to eat today.
+Ồ, thế à? Sao hôm nay bạn gái cậu lại mời khách? | Oh, really? Why is your girlfriend having people over today?
+Vì hôm qua là sinh nhật cô ấy, nhưng tuần này cô ấy bận quá, nên hôm nay mới mời. | Because yesterday was her birthday, but she's been too busy this week, so she's having people over today.
+Hôm nay cô ấy không bận à? | Isn't she busy today?
+Hôm nay là thứ Bảy, cuối tuần cô ấy không làm việc. | Today is Saturday, and she doesn't work on weekends.
+Bạn gái cậu tên là gì? Mình có quen cô ấy không?
+Cô ấy cũng họ Lý, tên là Lý Quý Mỹ. | Her last name is also Li. Her name is Guimei Li.
+Cái gì? Lý Quý Mỹ là bạn gái cậu á?! Mình quen cô ấy, bọn mình là bạn thân. Cô ấy còn mời ai nữa?
+Cô ấy còn mời bảy, tám bạn học nữa. | She's also invited seven or eight classmates.
+Sao cô ấy không mời mình? | Why didn't she invite me?
+Cậu hỏi mình thì mình biết hỏi ai? Tạm biệt. | How should I know? Goodbye.
+#50
+Em thích xem phim nước ngoài hay phim Trung Quốc? | Do you like foreign movies or Chinese movies?
+Em thích cả hai, nhưng em bận lắm nên không hay xem phim. | I like both, but I'm very busy, so I don't watch movies often.
+Cuối tuần này có một phim nước ngoài, phim này hay lắm, chúng mình đi xem nhé? Anh mời. | There's a foreign movie this weekend. It's really good. How about we go see it? My treat.
+Thế ạ? Cảm ơn anh. Thứ Bảy hay Chủ nhật? Phim nước nào vậy anh? | Really? Thank you. Saturday or Sunday? What country is the movie from?
+Tối thứ Bảy. Là một phim Nhật.
+Ôi! Tuyệt quá, thứ Bảy này em rảnh, em cũng rất thích xem phim Nhật. Mấy giờ mình gặp nhau? | Oh, great! I'm free this Saturday, and I love Japanese movies. What time should we meet?
+Sáu rưỡi nhé? Anh đến nhà em. | How about 6:30? I'll come to your house.
+Vâng. Hẹn gặp anh thứ Bảy.
+#51
+Cuối tuần bạn thường làm gì? | What do you usually do on weekends?
+Có lúc làm việc, có lúc đọc sách. | Sometimes I work, and sometimes I read.
+Cuối tuần bạn cũng làm việc à? Bạn không xem tivi à?
+Nhà mình không có tivi. Công việc của mình rất bận nên mình thường không có cuối tuần. Còn bạn? Cuối tuần bạn thích làm gì? | There's no TV at my house. I'm very busy with work, so I often don't get a weekend. How about you? What do you like to do on weekends?
+Mình thích nấu ăn, nên cuối tuần mình hay mời bạn bè đến nhà bạn gái mình ăn cơm. | I like to cook, so on weekends I often invite friends to my girlfriend's house for dinner.
+Sao bạn lại mời bạn bè đến nhà bạn gái? | Why do you invite friends to your girlfriend's house?
+Vì nhà cô ấy rất rộng. Mình nấu ăn, còn họ chơi bóng, nhảy múa, nghe nhạc. | Because her house is big. I cook, and they play ball, dance, and listen to music.
+Bạn bè bạn đều rất quý bạn, đúng không? | Your friends all like you a lot, right?
+Đúng vậy!
+#52 | A đến nhà B lần đầu.
+Chà! Nhà cậu rộng thế! Nhà cậu có mấy người? | Wow! Your house is so big! How many people are there in your family?
+Thế à? Mình thấy nhà mình không rộng lắm. Nhà mình có ba người. | Really? I don't think my house is that big. There are three people in my family.
+Chỉ có ba người thôi à? Bố mẹ cậu làm công việc gì? | Only three people? What kind of work do your parents do?
+Bố mình là bác sĩ, mẹ mình là giảng viên Đại học New York. | My dad is a doctor, and my mom teaches at NYU.
+Mẹ cậu ở nước ngoài à? Thế nhà cậu có cậu, bố cậu, còn ai nữa? | Is your mom abroad? So there's you, your dad, and who else?
+Còn có em gái mình nữa. | There's also my younger sister.
+Thế à? Em ấy bao nhiêu tuổi? Có xinh không? | Really? How old is she? Is she pretty?
+Mình là anh trai nó, mình thấy nó rất xinh. | I'm her brother; I think she's very pretty.
+Cậu có ảnh của em ấy không? | Do you have any photos of her?
+Có, nhưng bây giờ mình chỉ có một tấm thôi. Cậu xem, đây là ảnh của nó. Nó mười chín tuổi. | Yes, but I only have one right now. Look, this is her photo. She's 19.
+Chà, em gái cậu đẹp quá. Em ấy có bạn trai chưa?
+Mình nghĩ nó chưa có bạn trai, nó bận lắm. Cậu hỏi chuyện này làm gì? | I don't think she has a boyfriend yet. She's too busy. Why do you ask?
+Vì mình cũng chưa có bạn gái, nên mình rất muốn làm quen với em ấy. Cuối tuần em ấy cũng bận à? | Because I don't have a girlfriend yet, either, so I'd really like to meet her. Is she busy on weekends, too?
+Ừ, có lúc cuối tuần nó cũng rất bận. Nhưng thứ Bảy này là sinh nhật nó, hôm đó mình định mời nó đi ăn. | Yes, sometimes she's busy on weekends, too. But this Saturday is her birthday, and I want to take her out to eat that day.
+Bố cậu cũng đi à? | Is your dad going, too?
+Tuần này bố mình không ở nhà, bố đi New York thăm mẹ mình. | My dad isn't home this week; he went to New York to see my mom.
+Thế thứ Bảy mình mời cậu với em gái cậu ăn tối nhé? Em gái cậu thích ăn món Trung Quốc hay món Mỹ? | Then how about I take you and your sister out to dinner on Saturday? Does your sister like Chinese food or American food?
+Mình nghĩ nó thích cả hai, nhưng mình không muốn ăn món Mỹ. | I think she likes both, but I don't want to eat American food.
+Sao thế? Cậu không thích ăn món Mỹ à? | Why? Don't you like American food?
+Ừ, vì mình thấy món Mỹ không ngon. Nhưng vì mẹ mình không ở nhà, không có ai nấu món Trung Quốc, nên em gái mình với mình hay ăn món Mỹ. | No, I don't think American food tastes good. But my mom isn't home and nobody cooks Chinese food, so my sister and I often eat American food.
+Nhưng mình không muốn ăn món Trung Quốc, hai tuần nay mình ăn món Trung Quốc suốt. Chúng mình ăn món Nhật, cậu thấy sao? Mình rất thích ăn món Nhật. | But I don't feel like Chinese food. I've eaten it a lot these past two weeks. How about Japanese food? I love Japanese food.
+Tuyệt quá! Em gái mình với mình cũng đều rất thích ăn món Nhật. | Great! My sister and I both love Japanese food, too.
+#53 | Ở nhà hàng
+Thưa anh, anh chị muốn uống gì ạ? | What would you like to drink, sir?
+Ở đây có bia không?
+Có ạ. Bia Nhật, bia Trung Quốc chúng tôi đều có. | Yes, we do. We have both Japanese and Chinese beer.
+Anh thấy bia Nhật ngon hơn hay bia Trung Quốc ngon hơn? | Which do you think tastes better, Japanese beer or Chinese beer?
+Cả hai đều khá ngon ạ. | Both are pretty good.
+Được, vậy cho tôi bia Nhật nhé! | OK, then I'll have a Japanese beer!
+Còn chị thì sao ạ? | And you, miss?
+Cô ấy cũng uống bia. | She'll have a beer, too.
+Xin hỏi chị bao nhiêu tuổi ạ?
+Năm nay tôi mười tám tuổi. | I'm 18.
+Cà phê ở đây khá ngon, chị uống cà phê nhé? | Our coffee is pretty good. How about some coffee?
+Tại sao? Tôi cũng muốn uống một chút bia. | Why? I'd like some beer, too.
+Vì chị còn nhỏ tuổi quá.
+À! Đúng rồi! Em uống trà đi! | Oh, that's right! Why don't you have some tea?
+Nhưng em không thích uống trà. | But I don't like tea.
+Thế em muốn uống cà phê không? | Then would you like some coffee?
+Để em nghĩ một chút. | Let me think about it.
+Nghĩ gì nữa? | What is there to think about?
+Hôm nay em định mười rưỡi đi ngủ, nên bây giờ không muốn uống cà phê. | I plan to go to bed at 10:30 tonight, so I don't want coffee now.
+#54
+Nhìn kìa! Đằng kia có một cô gái xinh quá. Cậu có quen cô ấy không? | Look! There's a pretty girl over there. Do you know her?
+Đâu? Để mình xem nào. Ừm, mình quen, cô ấy là bạn học của mình. Cậu muốn làm quen với cô ấy à? | Where? Let me see. Mmm, I know her. She's my classmate. Would you like to meet her?
+Cô ấy xinh quá. Mình rất muốn làm quen với cô ấy. | She's so pretty. I'd love to meet her.
+Được, để mình giới thiệu cho. … Trương Tiểu Văn, lâu quá không gặp, cậu khỏe không? | OK, I'll introduce you. … Xiaowen Zhang, long time no see! How are you?
+A! Lý Mỹ Anh, là cậu à! Lâu quá không gặp. | Ah! Meiying Li, it's you! Long time no see.
+Cậu qua đây một chút được không? | Could you come over here for a second?
+Được. Có chuyện gì thế? | Sure. What's up?
+Đây là bạn thân của mình, anh Vương, anh ấy tên là Vương Đại Trung, nhưng mình gọi anh ấy là Tiểu Vương. Tiểu Vương, đây là bạn học cũ của mình, Trương Tiểu Văn. | This is my good friend, Mr. Wang. His name is Dazhong Wang, but I call him Little Wang. Little Wang, this is my old classmate, Xiaowen Zhang.
+Chào cô Trương. Rất vui được làm quen với cô. | Hello, Miss Zhang. Nice to meet you.
+Chào anh Vương.
+Hai người ngồi đây một lát nhé. Mình đi vệ sinh một chút. | Why don't you two sit here for a bit? I'm going to run to the restroom.
+#55
+Thứ Sáu Tiểu Vương mời khách, đúng không? Anh có đi không? | Little Wang had people over on Friday, right? Did you go?
+Đúng rồi! Anh có đi. | That's right! I went.
+Có vui không? Anh ấy mời mấy người?
+Vui lắm! Anh ấy mời tám người.
+Tám người đó là ai? Em có quen họ không?
+Đều là bạn học cũ của anh ấy, anh nghĩ em không quen họ đâu. | They were all his old classmates. I don't think you know them.
+Thế à? Cô Trương có đi không? | Really? Did Miss Zhang go?
+Cô Trương? Cô Trương nào?
+Trương Tiểu Văn, bạn "cũ" của anh ấy. Cô ấy chẳng phải là bạn học đại học của Tiểu Vương à? | Xiaowen Zhang. Your "old" friend. Wasn't she Little Wang's college classmate?
+À! Cô Trương đó. Cô ấy không đi.
+Thế còn cô Lý? Cô ấy cũng là bạn học cũ của Tiểu Vương. | What about Miss Li? She's also an old classmate of Little Wang's.
+Cô ấy có đi. Chồng cô ấy cũng đi.
+Có bia không?
+Có.
+Thế à? Bia Mỹ hay bia ngoại? | Really? American beer or imported beer?
+Có cả hai, còn có trà, coca và các loại rượu khác nữa. | Both. There was also tea, Coke, and other alcoholic drinks.
+Anh có uống bia không? | Did you drink any beer?
+Có, nhưng anh chỉ uống hai chai thôi. | Yes, but I only had two bottles.
+Mọi người có nhảy không? | Did you all dance?
+Bọn anh không nhảy, chỉ nói chuyện, nghe nhạc thôi. | We didn't dance; we just chatted and listened to music.
+Mấy giờ anh về nhà? Mười rưỡi em đi ngủ, lúc đó anh vẫn chưa về. | What time did you get home? I went to bed at 10:30, and you still weren't home then.
+Hai giờ anh mới về. | I didn't get home until 2:00.
+Cái gì? Anh ở nhà anh ấy cả buổi tối mà chỉ uống hai chai bia thôi à? | What? You were at his house all evening and only drank two bottles of beer?
+Em chỉ hỏi anh uống mấy chai bia, có hỏi anh có uống rượu khác không đâu. | You only asked how many beers I had. You didn't ask if I had anything else to drink.
+Thế anh có uống rượu khác không? | Then did you have anything else to drink?
+Anh uống hai chai bia, còn uống thêm ba ly cocktail nữa. | I had two bottles of beer, and I also had three cocktails.
+#56 | Chuông điện thoại reo
+A lô?
+Xin hỏi có Cao Đại Trung ở đó không ạ? | May I speak to Dazhong Gao?
+Tôi đây. Ai đấy ạ? | This is he. Who's calling?
+Đại Trung, mình là Trương Hữu Sinh đây.
+A! Tiểu Trương! Chào cậu! Có việc gì không? | Ah, Little Zhang! Hi! What's up?
+Không có việc gì. Lâu quá không gặp nên mình muốn gọi điện hỏi xem cậu thế nào. | Nothing much. It's been a long time, so I wanted to call and see how you're doing.
+Mình bận lắm. Tuần này mình có ba bài thi. Hôm qua thi một bài, hôm nay thi một bài, mai còn phải thi một bài nữa. | I'm really busy. I have three tests this week. I took one yesterday and one today, and I have another one tomorrow.
+Bài thi ngày mai là buổi sáng hay buổi chiều?
+Buổi sáng. | In the morning.
+Thi xong cậu định làm gì? Có muốn đi uống một ly cà phê không? | What are you doing after the test? Do you want to go get a cup of coffee?
+Xin lỗi nhé, buổi chiều mình còn hai tiết học nữa. | Sorry, I still have two classes in the afternoon.
+Thế khi nào cậu rảnh? | Then when are you free?
+Sau thứ Sáu mình mới rảnh. Cuối tuần này mình không có việc gì, mình định ở nhà đọc sách, ngủ. | I won't be free until after Friday. I don't have any plans this weekend. I'm going to stay home, read, and sleep.
+Chiều thứ Bảy bạn gái mình với mình đi xem phim, cậu có muốn đi cùng bọn mình không? | My girlfriend and I are going to see a movie Saturday afternoon. Do you want to come with us?
+Hai cậu muốn xem phim nào? | Which movie do you want to see?
+Bọn mình muốn xem phim "1911". | We want to see "1911."
+Đừng đi xem phim đó. Hôm qua anh trai mình đi xem rồi, anh ấy chẳng thích tí nào, anh ấy thấy phim này rất chán. | Don't go see that movie. My older brother saw it yesterday, and he really didn't like it. He thought it was really boring.
+Cậu không muốn xem phim này à? | You don't want to see it?
+Ừ! Cậu với bạn gái đi đi! | No, I don't. You and your girlfriend go ahead!
+Thế xem phim xong mình với bạn gái mình muốn qua nhà cậu chơi, được không? | Then after the movie, my girlfriend and I would like to come over to your house. Is that OK?
+Được chứ! Mấy giờ hai cậu đến? | Sure! What time are you coming?
+Cậu muốn bọn mình đến lúc mấy giờ?
+Bốn rưỡi đến nhé! | Why don't you come at 4:30?
+Bốn rưỡi à? Không vấn đề gì! … Ừm, Đại Trung này, bạn gái mình quen một cô gái xinh lắm, cô ấy rất muốn làm quen với cậu. Cô ấy đi cùng bọn mình được không? | 4:30? No problem! … Mmm, Dazhong, my girlfriend knows a pretty girl who really wants to meet you. Can she come with us?
+Cậu định giới thiệu bạn gái cho mình à? | Are you trying to set me up with someone?
+Đúng rồi. Cô Lý này xinh lắm! | That's right. This Miss Li is very pretty!
+Tuyệt quá! Hẹn gặp bốn rưỡi chiều thứ Bảy ở nhà mình. | Excellent! See you at my house at 4:30 Saturday afternoon.
+#57 | Chuông điện thoại reo
+A lô?
+Xin hỏi có Cao Đại Trung ở nhà không ạ?
+Chờ một chút nhé, để chị đi xem nó có nhà không… Đại Trung, điện thoại này. | Just a moment, please. I'll go see if he's home. … Dazhong, phone!
+Vâng. Ai thế chị?
+Chị không hỏi, nhưng chị nghĩ là Trương Hữu Sinh. | I didn't ask, but I think it's Yousheng Zhang.
+A lô, mình là Cao Đại Trung, ai đấy ạ? | Hello, this is Dazhong Gao. Who's calling?
+Đại Trung, mình là Trương Hữu Sinh đây.
+A! Tiểu Trương, chào cậu! Có việc gì không? | Ah! Little Zhang, hi! What's up?
+Không có việc gì, bạn gái mình bảo mình hỏi cậu thấy cô Lý thế nào? | Nothing much. My girlfriend wanted me to ask what you think of Miss Li.
+Mình thấy cô ấy rất xinh, mình rất thích cô ấy. | I think she's very pretty. I really like her.
+Thế sao cậu vẫn chưa gọi điện cho cô ấy? Bọn mình giới thiệu hai người với nhau xong, cậu không gọi cho cô ấy, nên bạn gái mình không vui lắm. | Then why haven't you called her yet? After we introduced you two, you didn't call her, so my girlfriend isn't happy.
+Tuần này mình bận quá, không rảnh. Tuần sau có hai bài thi tiếng Trung. | I've been too busy this week; I haven't had any free time. I have two Chinese tests next week.
+Tiếng Trung của cô Lý rất tốt, ở nhà cô ấy nói tiếng Trung với bố mẹ, mình nghĩ cô ấy có thể giúp cậu chuẩn bị thi. | Miss Li's Chinese is very good. She speaks Chinese with her parents at home. I think she can help you prepare for the tests.
+Thế à? Tuyệt quá! Số điện thoại nhà cô ấy là bao nhiêu? | Really? Great! What's her home phone number?
+Để mình tìm xem, a! Đây rồi. Số của cô ấy là 458-2697. Nếu tiện thì hôm nay cậu gọi cho cô ấy được không? | Let me look. Ah! Here it is. Her number is 458-2697. If it's not too much trouble, can you call her today?
+Được, cảm ơn cậu! Mình gọi cho cô ấy ngay bây giờ, mời cô ấy đi uống cà phê với mình. | OK, thanks! I'll call her right now and invite her out for a cup of coffee.
+Đại Trung, chị phải gọi điện cho một người bạn.
+Xin lỗi nhé, chị gái mình cần dùng điện thoại. | Sorry, my sister needs to use the phone.
+Được! Tạm biệt.
+Tạm biệt.
+#58
+Hôm qua ở nhà Tiểu Trương mình làm quen được một cô gái rất xinh. Cô ấy nói cô ấy biết cậu. | Yesterday I met a pretty girl at Little Zhang's house. She said she knows you.
+Thế à? Cô ấy tên là gì? | Really? What's her name?
+Cô ấy nói cô ấy họ Cao, nhưng không nói tên với mình, mình cũng không hỏi. | She said her last name is Gao, but she didn't tell me her first name, and I didn't ask, either.
+Đúng rồi! Mình có quen một cô họ Cao. | That's right! I know a Miss Gao.
+Tuyệt quá! Số điện thoại của cô ấy là bao nhiêu? | Great! What's her phone number?
+Cậu hỏi cái này làm gì? | Why do you ask?
+Vì mình muốn gọi điện mời cô ấy đi xem phim. | Because I want to call her and invite her to a movie.
+Thế thì mình phải nghĩ đã. | Then I'll have to think about it.
+Nghĩ gì? | What is there to think about?
+Cô ấy là bạn gái của Tiểu Lý, mình không muốn Tiểu Lý buồn.
+Thế thì cậu đừng nói với Tiểu Lý, mình cũng không nói với anh ấy. | Then don't tell Little Li, and I won't tell him, either.
+#59
+Cậu đã gặp người nhà của bạn gái chưa? | Have you met your girlfriend's family?
+Chưa. Thứ Sáu tuần sau mình mới gặp họ.
+Mọi người hẹn gặp ở đâu? | Where are you meeting them?
+Sáu giờ chiều mình đến nhà họ, bạn gái mình giới thiệu xong thì cả nhà cùng đi ăn ở một nhà hàng. Tuần trước chú của cô ấy mới mở một nhà hàng, mình nghĩ chắc là đến đó ăn! | I'm going to their house at 6:00 p.m. After my girlfriend introduces us, we're all going to a restaurant to eat. Her dad's younger brother opened a restaurant last week, so I guess we'll eat there.
+Họ là người Trung Quốc, chắc đây là nhà hàng Trung Quốc nhỉ! | They're Chinese, so it must be a Chinese restaurant, right?
+Đúng vậy! Ăn xong, mọi người sẽ về nhà họ uống cà phê. | That's right! After dinner, we're going back to their house for coffee.
+Bây giờ chắc cậu vui lắm nhỉ! | You must be very happy now!
+Ừ! Cậu giúp mình luyện trước những gì hôm đó mình sẽ nói với bố mẹ cô ấy được không? | I am! Could you help me practice what I'm going to say to her parents that day?
+Được chứ! Cậu muốn nói gì với họ? | Sure! What do you want to say to them?
+Nếu cậu là mình thì cậu sẽ nói gì? | If you were me, what would you say?
+Cậu có thể nói: "Cháu rất vui được gặp hai bác ạ." | You can say, "I'm very happy to meet you."
+Được! Mình sẽ về nhà luyện. Cảm ơn cậu! | OK! I'll go home and practice. Thanks!
+Đừng khách sáo. Mình cũng muốn hỏi cậu một câu. | You're welcome. I want to ask you something, too.
+Cậu hỏi đi! | Go ahead!
+Bạn gái cậu có một cô em gái rất xinh, cậu giới thiệu em ấy cho mình được không? | Your girlfriend has a pretty younger sister. Could you introduce her to me?
+Xin lỗi, không được rồi, vì em ấy còn nhỏ quá, bố em ấy nói em ấy chưa được có bạn trai. | Sorry, I can't, because she's still too young. Her dad says she can't have a boyfriend yet.
+#60
+Thầy Lý ơi, cho tôi hỏi con trai tôi học tiếng Trung thế nào rồi ạ? | Teacher Li, may I ask how my son is doing with his Chinese?
+Em ấy viết chữ rất đẹp, nhưng nói chậm quá. | His handwriting is beautiful, but he speaks too slowly.
+Vâng, bố cháu là người Trung Quốc, tôi sẽ bảo cháu từ nay nói tiếng Trung với bố thường xuyên hơn. | OK, his dad is Chinese. From now on I'll have him speak Chinese with his dad often.
+Thế thì tốt quá! Tôi nghĩ sau này Tiểu Vương có thể nói tiếng Trung rất giỏi. | That would be great! I think Little Wang will be able to speak Chinese very well in the future.
+Nhưng bố cháu lâu lắm rồi không nói tiếng Trung, nên cũng nói không tốt lắm. | But his dad hasn't spoken Chinese in a long time, so he doesn't speak it very well, either.
+Vậy Tiểu Vương có thể tìm một người Trung Quốc để luyện cùng. | Then Little Wang can find a Chinese person to practice with.
+Chúng tôi không quen người Trung Quốc nào khác. Thầy giới thiệu cho chúng tôi vài người được không ạ? | We don't know any other Chinese people. Could you introduce us to a few?
+Bạn bè người Trung Quốc của tôi đều nói tiếng Trung nhanh quá, vì họ không biết cách nói chuyện với người nước ngoài. | My Chinese friends all speak Chinese too fast because they don't know how to talk with foreigners.
+Thầy nói rất đúng. Chúng tôi sẽ đi tìm người khác. | You're absolutely right. We'll go find someone else.
+#61
+Tuần này cậu có mấy bài thi?
+Có hai bài. Hôm qua mình thi một bài, hôm nay thi một bài. | Two. I took one yesterday and one today.
+Thế à? Cậu thi thế nào? | Really? How did you do?
+Bài thi tiếng Trung mình làm rất tốt, nhưng bài thi tiếng Anh thì làm rất tệ. | I did very well on the Chinese test, but I did really badly on the English test.
+Sao bài thi tiếng Anh cậu lại làm không tốt? Cậu không chuẩn bị à? | Why didn't you do well on the English test? Didn't you prepare?
+Mình có chuẩn bị. Nhưng tối qua mình ngủ không ngon, nên sáng nay chín giờ mười lăm mới dậy, mười giờ mới đến trường. | I did. But I didn't sleep well last night, so I didn't get up until 9:15 this morning, and I didn't get to school until 10:00.
+Mấy giờ bắt đầu thi?
+Chín rưỡi đã bắt đầu rồi. | It had already started at 9:30.
+#62
+Người kia là ai?
+Người nào? Ở đó có hai người. | Which person? There are two people over there.
+Người đàn ông ấy. | The man.
+À, đó là con trai tôi.
+Anh có hai con trai, đúng không? Đó là con trai lớn hay con trai nhỏ? | You have two sons, right? Is he the older one or the younger one?
+Nó là đứa lớn; đứa nhỏ bây giờ ở Nhật. | He's the older one. The younger one is in Japan now.
+#63
+Giáo viên tiếng Trung của bạn là nam hay nữ?
+Bọn mình có hai giáo viên; một người họ Bạch, một người họ Lý. | We have two teachers. One's last name is Bai, and the other's is Li.
+Người nào là nam? | Which one is a man?
+Cô Bạch là nữ; thầy Lý là nam. | Teacher Bai is a woman; Teacher Li is a man.
+#64
+Tối nay có hai bộ phim, bạn muốn xem phim nào? | There are two movies tonight. Which one do you want to see?
+Là phim Trung Quốc hay phim nước ngoài?
+Cả hai đều là phim nước ngoài. Một phim tiếng Pháp, một phim tiếng Nhật. | Both are foreign movies. One is in French, and one is in Japanese.
+#65
+Ba chữ này, bạn biết mấy chữ?
+Mình biết một chữ.
+Thế à? Bạn biết chữ nào? | Really? Which one do you know?
+Mình biết chữ này.
+Còn hai chữ này?
+Hai chữ này mình đều không biết. | I don't know either of them.
+Đây là chữ gì? | What character is this?
+Là chữ "大" (dà, to). | It's the character "大" (dà, big).
+Sai rồi! Đây là chữ "太" (tài, quá). Cả ba chữ này bạn đều không biết. | Wrong! This is the character "太" (tài, too). You don't know any of these three characters.
+#66
+Bạn thấy học ngữ pháp khó hơn hay viết chữ Hán khó hơn? | Which do you think is harder, learning grammar or writing Chinese characters?
+Khó nói lắm. Ngữ pháp bài 8 rất dễ, nhưng từ mới thì nhiều, có từ rất khó. | It's hard to say. The grammar in Lesson 8 is easy, but there are a lot of new words, and some are really hard.
+Thế à? Bài này có mấy từ mới? | Really? How many new words are there in this lesson?
+Hôm nay cô giáo dạy bọn mình ba mươi từ. Hai mươi từ khó, mười từ dễ. Ngay ngày mai bọn mình phải kiểm tra từ mới. Nhưng cô nói cô chỉ kiểm tra mười từ khó và năm từ dễ thôi. | Today the teacher taught us 30. Twenty are hard, and ten are easy. We have a vocabulary quiz tomorrow already. But the teacher said she'll only test us on ten hard ones and five easy ones.
+#67
+Cậu tìm gì thế?
+Mình tìm cuốn "Ông già và biển cả" của mình. | I'm looking for my copy of "The Old Man and the Sea."
+Ở đây có hai cuốn, cậu lại xem cuốn nào là của cậu. | There are two books here. Come see which one is yours.
+Cả hai đều không phải của mình. Cuốn "Ông già và biển cả" của mình là bản tiếng Anh; hai cuốn đó đều là bản tiếng Trung. | Neither one is mine. My copy of "The Old Man and the Sea" is in English; those two are both in Chinese.
+#68
+A lô?
+Đại Trung à? Mình là Tiểu Lý đây. | Dazhong? This is Little Li.
+Tiểu Lý! Có việc gì không? | Little Li! What's up?
+Cô Trương bảo mình gọi điện hỏi cậu, sao hôm nay cậu không đi học? | Teacher Zhang wanted me to call and ask why you didn't come to class today.
+Vì tối qua mình ngủ muộn quá, nên sáng nay mười giờ mới dậy. | Because I went to bed too late last night, I didn't get up until 10:00 this morning.
+Sao cậu ngủ muộn thế? | Why did you go to bed so late?
+Vì hôm qua là sinh nhật Văn Sinh, nên mấy người bạn mời cậu ấy đi uống bia. Một rưỡi mình mới về nhà. | Yesterday was Wensheng's birthday, so a few friends took him out for beer. I didn't get home until 1:30.
+Cậu có uống bia không?
+Có uống.
+Nhưng sang năm cậu mới hai mươi mốt tuổi, sao cậu uống rượu bia được? | But you won't be 21 until next year. How could you drink?
+Tháng Một năm nay mình đã hai mươi mốt tuổi rồi. | I already turned 21 this January.
+Ồ, thế à? Xin lỗi nhé. Cậu uống có nhiều không? | Oh, really? Sorry. Did you drink a lot?
+Không nhiều. Mình chỉ uống một chút thôi. | Not much. I only drank a little.
+Uống nhiều rượu quá không tốt đâu. Sau này đừng uống nữa. | Drinking too much isn't good for you. Don't drink anymore.
+Đừng nói với mình chuyện này, đi mà nói với Văn Sinh ấy. Cậu ấy uống nhiều chai bia lắm. … Này, Tiểu Lý, bài thi hôm nay có khó không? | Don't tell me that; go tell Wensheng. He drank a lot of beers. … Hey, Little Li, was today's test hard?
+Hơi khó. Mình nghĩ mọi người đều làm bài rất tệ. | It was a little hard. I think everybody did really badly.
+Mình không đi học, chắc cô giáo không vui lắm nhỉ? | I didn't go to class, so the teacher must have been upset, right?
+Khó nói lắm. Mình thấy cô ấy hơi không vui. | It's hard to say. I think she was a little upset.
+Ngày mai bọn mình bắt đầu học bài 10, tối nay mình phải ở nhà chuẩn bị bài trước. | We're starting Lesson 10 tomorrow. I have to stay home tonight and look it over.
+Cậu có muốn mình qua nhà cậu làm bài tập cùng không? | Do you want me to come over and do homework with you?
+Cái gì? Hôm nay bọn mình có bài tập à? Cậu qua nhanh lên. | What? We have homework today? Please come over quick.
+Được! Mình qua ngay đây. | OK! I'll come over right now.
+#69
+Tuần này chúng ta có hai bài kiểm tra. Bài khó thì mọi người đều làm rất tốt, nhưng bài dễ thì nhiều người làm rất tệ. | We had two tests this week. Everybody did very well on the hard one, but a lot of people did really badly on the easy one.
+Vì bài thứ nhất là kiểm tra ngữ pháp nên cô thấy khó. Nhưng cô dạy ngữ pháp hay như vậy, nên chúng em cũng đều học rất tốt. Mọi người đều làm tốt là chuyện bình thường thôi ạ. | The first one was a grammar test, so you think it was hard. But you teach grammar so well that we all learned it very well, too. It's only normal that everyone did well.
+Bạn ấy nói rất đúng! Bài thứ hai là kiểm tra từ mới. Bài này nhiều từ mới quá, nên chúng em làm không tốt ạ. | He's absolutely right! The second one was a vocabulary test. This lesson has too many new words, so we didn't do well on it.
+#70
+Tiểu Trung, bố về nhà chưa con? | Little Zhong, is your dad home yet?
+Bố về rồi ạ. | He's already back.
+Bố đang làm gì?
+Bố đang xem tivi ở phòng khách ạ.
+Mẹ cũng đi làm, sao về nhà rồi bố thì xem tivi còn mẹ thì nấu cơm? | I have a job, too. Why is it that after we get home, he's watching TV while I'm cooking?
+Bố ơi, mẹ hơi không vui, bố mau vào giúp mẹ nấu cơm đi. | Dad, Mom's a little upset. Hurry and go help her cook.
+Bố mệt quá, hôm nay họp những hai cuộc. Con vào giúp mẹ được không? | I'm so tired. I had two meetings today. Can you go help her?
+Không được ạ. Hôm nay con nhiều bài tập lắm. | I can't. I have a lot of homework today.
+Thế sao bây giờ con lại nghe nhạc mà không làm bài tập? | Then why are you listening to music instead of doing your homework?
+Con không nghe nhạc, con đang nghe băng ghi âm giờ học tiếng Trung. | I'm not listening to music; I'm listening to a recording from my Chinese class.
+Thế à? Con vừa học vừa ghi âm được à? | Really? You can record while you're in class?
+Vâng. Ngữ pháp tiếng Trung khó lắm, nên lúc cô giáo dạy ngữ pháp, mọi người đều vừa nghe vừa ghi âm. | Yes. Chinese grammar is so hard that when the teacher is teaching it, everybody listens and records at the same time.
+Máy tính của con ghi âm được à? | Can your computer record audio?
+Được ạ, nhưng ghi không tốt lắm. | Yes, but it doesn't record well.
+Tháng sau bố mua cho con một cái máy tính mới. | Next month, I'll buy you a new computer.
+Thật ạ? Tuyệt quá! Bố ơi, ăn cơm xong mình đi xem máy tính luôn được không? | Really? Great! Dad, can we go look at computers right after dinner?
+Được chứ! Nhưng tháng sau bố mới mua cho con được, vì lúc đó bố mới có tiền. | Sure! But I can't buy you one until next month, because I won't have the money until then.
+Vâng! Máy tính hiện giờ của con vẫn dùng tạm được. | OK! My current computer is still all right.
+Con vào hỏi mẹ xem ăn xong có muốn đi xem máy tính cùng bố con mình không. Xem máy tính xong, bố mời hai mẹ con đi ăn kem. | Go ask your mom if she'd like to come look at computers with us after dinner. After that, I'll treat the two of you to ice cream.
+Hai bố con đang nói gì thế? Vào ăn cơm đi. | What are you two talking about? Come eat.
+Được, mình đi xem hôm nay mẹ nấu món gì nào! Lúc ăn cơm, con kể cho bố mẹ nghe học tiếng Trung có thú vị không nhé. | OK, let's go see what Mom made for us today! While we eat, you can tell us if learning Chinese is interesting.
