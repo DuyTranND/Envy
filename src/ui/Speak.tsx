@@ -1,8 +1,12 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
+import type { ChatScenario } from '../lib/chat-scenarios'
+import { REAL_DIALOGUES, SPOKEN_SWAPS, type RealDialogue } from '../lib/real-talk'
 import { isDue } from '../lib/srs'
 import type { Dialogue } from '../lib/types'
 import { useApp } from './app-context'
-import { both } from './Hanzi'
+import { Chat } from './Chat'
+import { both, Listen } from './Hanzi'
+import { RealTalks } from './RealTalks'
 import { Talk } from './Talk'
 import { Tapes } from './Tapes'
 
@@ -17,6 +21,11 @@ export function nextDialogue(dialogues: Dialogue[], cards: ReturnType<typeof use
 export function Speak({ open, onOpen }: { open: string | null; onOpen: (id: string | null) => void }) {
   const { t, dialogues, cards, settings } = useApp()
   const [all, setAll] = useState(false)
+  const [chatScenario, setChatScenario] = useState<ChatScenario | null>(null)
+  const [realOpen, setRealOpen] = useState<RealDialogue | null>(null)
+  const [showSwaps, setShowSwaps] = useState(false)
+  const realDialog = useRef<HTMLDialogElement>(null)
+  const swapsDialog = useRef<HTMLDialogElement>(null)
   const now = Date.now()
   const next = nextDialogue(dialogues, cards, now)
   const done = dialogues.filter((d) => cards.has(d.id)).length
@@ -27,9 +36,12 @@ export function Speak({ open, onOpen }: { open: string | null; onOpen: (id: stri
     return [d.id, [[...words].filter((w) => cards.has(w)).length, words.size] as const]
   })), [dialogues, cards])
 
-  useEffect(() => { window.scrollTo(0, 0) }, [open])
+  useEffect(() => { window.scrollTo(0, 0) }, [open, chatScenario])
+  useEffect(() => { if (realOpen) realDialog.current?.showModal() }, [realOpen])
+  useEffect(() => { if (showSwaps) swapsDialog.current?.showModal() }, [showSwaps])
   const current = dialogues.find((d) => d.id === open)
   if (current) return <Talk key={current.id} dialogue={current} number={dialogues.indexOf(current) + 1} onEnd={() => onOpen(null)} />
+  if (chatScenario) return <Chat scenario={chatScenario} onPick={setChatScenario} onBack={() => setChatScenario(null)} />
 
   const status = (d: Dialogue) => (!cards.has(d.id) ? 'stNew' : isDue(cards.get(d.id)!, now) ? 'stDue' : 'stSpoken')
   const at = next ? dialogues.indexOf(next) : 0
@@ -37,6 +49,23 @@ export function Speak({ open, onOpen }: { open: string | null; onOpen: (id: stri
 
   return (
     <main className="speak">
+      <Chat scenario={null} onPick={setChatScenario} onBack={() => setChatScenario(null)} />
+      <section className="real-talk">
+        <div className="real-head">
+          <h1>{t('realTalkTitle')}</h1>
+          <button type="button" className="ghost" onClick={() => setShowSwaps(true)}>{t('swapsBtn')}</button>
+        </div>
+        <p className="note">{t('realTalkNote')}</p>
+        <div className="real-grid">
+          {REAL_DIALOGUES.map((rd) => (
+            <button key={rd.id} type="button" className="real-card" onClick={() => setRealOpen(rd)}>
+              <strong>{settings.lang === 'vi' ? rd.titleVi : rd.titleEn}</strong>
+              <span className="real-first" lang="zh-CN">{rd.lines[0].zh}</span>
+              <small>{settings.lang === 'vi' ? rd.sceneVi : rd.sceneEn}</small>
+            </button>
+          ))}
+        </div>
+      </section>
       <section>
         <h1>{t('talks')}</h1>
         <p className="note">{t('talksNote')}</p>
@@ -62,7 +91,56 @@ export function Speak({ open, onOpen }: { open: string | null; onOpen: (id: stri
           <button type="button" className="ghost" onClick={() => setAll(true)}>{t('allTalks', dialogues.length)}</button>
         )}
       </section>
+      <RealTalks />
       <Tapes />
+      <dialog ref={realDialog} className="nuances-dialog" onClose={() => setRealOpen(null)} onClick={(e) => e.target === e.currentTarget && realDialog.current?.close()}>
+        {realOpen && (
+          <section className="card">
+            <h2>{settings.lang === 'vi' ? realOpen.titleVi : realOpen.titleEn}</h2>
+            <p className="note">{settings.lang === 'vi' ? realOpen.sceneVi : realOpen.sceneEn}</p>
+            <ul className="real-lines">
+              {realOpen.lines.map((l, i) => (
+                <li key={i} className="real-line">
+                  <div className="real-line-top">
+                    <span className="who">{l.who}</span>
+                    <Listen text={l.zh} label />
+                  </div>
+                  <p className="real-zh" lang="zh-CN">{l.zh}</p>
+                  <p className="py">{l.py}</p>
+                  {both(l.vi, l.en, settings.lang).map(([lang, txt]) => <p key={lang} className="real-tr" lang={lang}>{txt}</p>)}
+                </li>
+              ))}
+            </ul>
+            <footer className="actions">
+              <button type="button" className="ghost" onClick={() => realDialog.current?.close()}>{t('close')}</button>
+            </footer>
+          </section>
+        )}
+      </dialog>
+      <dialog ref={swapsDialog} className="nuances-dialog" onClose={() => setShowSwaps(false)} onClick={(e) => e.target === e.currentTarget && swapsDialog.current?.close()}>
+        {showSwaps && (
+          <section className="card">
+            <h2>{t('swapsTitle')}</h2>
+            <div className="nuances-list">
+              {SPOKEN_SWAPS.map((s) => (
+                <div key={s.id} className="nuance-item">
+                  <div className="swap-row">
+                    <span className="swap-old"><small>{t('textbookLabel')}:</small> <del lang="zh-CN">{s.textbook}</del></span>
+                    <span className="swap-new"><small>{t('realLifeLabel')}:</small> <strong lang="zh-CN">{s.real}</strong></span>
+                    <Listen text={s.real.split('/')[0].trim()} />
+                  </div>
+                  <p className="py">{s.realPy}</p>
+                  <p className="nuance-body">{settings.lang === 'vi' ? s.vi : s.en}</p>
+                  <p className="nuance-ex">{settings.lang === 'vi' ? s.noteVi : s.noteEn}</p>
+                </div>
+              ))}
+            </div>
+            <footer className="actions">
+              <button type="button" className="ghost" onClick={() => swapsDialog.current?.close()}>{t('close')}</button>
+            </footer>
+          </section>
+        )}
+      </dialog>
     </main>
   )
 }

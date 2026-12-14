@@ -3,6 +3,7 @@ import { buildPlan, type Step } from '../lib/session'
 import { dayOf, isDue } from '../lib/srs'
 import { stats } from '../lib/stats'
 import { useApp } from './app-context'
+import { Progress } from './Progress'
 import { nextDialogue } from './Speak'
 
 export function Days() {
@@ -20,7 +21,7 @@ export function Days() {
 }
 
 export function Home({ onStart, onSpeak }: { onStart: (steps: Step[]) => void; onSpeak: (id: string) => void }) {
-  const { t, pack, dialogues, cards, reviews, settings, voice, setSettings } = useApp()
+  const { t, pack, dialogues, cards, reviews, settings, voice } = useApp()
   const now = Date.now()
   const day = dayOf(now)
   // `day` is listed so the plan is rebuilt when the app stays open overnight.
@@ -79,9 +80,7 @@ export function Home({ onStart, onSpeak }: { onStart: (steps: Step[]) => void; o
         <Days />
       </section>
       {voice !== null && <p className="note">{t(voice ? 'voiceNote' : 'noVoice')}</p>}
-      <button type="button" className="quiet language" onClick={() => setSettings({ ...settings, lang: settings.lang === 'vi' ? 'en' : 'vi' })}>
-        {settings.lang === 'vi' ? 'English' : 'Tiếng Việt'}
-      </button>
+      <Progress />
     </main>
   )
 }

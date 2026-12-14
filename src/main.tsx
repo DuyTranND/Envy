@@ -13,15 +13,18 @@ import { apply, replay } from './lib/srs'
 import type { Review, Settings } from './lib/types'
 import './style.css'
 import { AppContext, type App } from './ui/app-context'
-import { Books } from './ui/Books'
+import { English } from './ui/English'
 import { Home } from './ui/Home'
-import { Progress } from './ui/Progress'
 import { Session } from './ui/Session'
 import { Speak } from './ui/Speak'
 import { Words } from './ui/Words'
+import { Writing } from './ui/Writing'
 
-const PAGES = ['today', 'speak', 'words', 'book', 'progress'] as const
+const PAGES = ['today', 'speak', 'writing', 'words'] as const
 type Page = (typeof PAGES)[number]
+const PAGE_ZH: Record<Page, string> = { today: '今天', speak: '口语', writing: '写字', words: '词汇' }
+type Track = 'zh' | 'en'
+const TRACK_KEY = 'twotongues.track'
 
 function Root() {
   const [content, setContent] = useState<Awaited<ReturnType<typeof loadContent>> | null>(null)
@@ -30,8 +33,19 @@ function Root() {
   const [settings, setSettingsState] = useState(loadSettings)
   const [failed, setFailed] = useState(false)
   const [page, setPage] = useState<Page>('today')
+  const [track, setTrackState] = useState<Track>(() => {
+    try { return localStorage.getItem(TRACK_KEY) === 'en' ? 'en' : 'zh' } catch { return 'zh' }
+  })
+  const setTrack = (next: Track) => {
+    setTrackState(next)
+    setTalk(null)
+    setChar(null)
+    window.scrollTo(0, 0)
+    try { localStorage.setItem(TRACK_KEY, next) } catch { /* ignore */ }
+  }
   const [steps, setSteps] = useState<Step[] | null>(null)
   const [talk, setTalk] = useState<string | null>(null)
+  const [char, setChar] = useState<string | null>(null)
   const voice = useChineseVoice()
   const t = useMemo(() => translate(settings.lang), [settings.lang])
 
@@ -93,16 +107,38 @@ function Root() {
         <Session steps={steps} onEnd={end} />
       ) : (
         <div className="shell">
-          <nav className="nav">
-            {PAGES.map((p) => (
-              <button type="button" key={p} aria-current={p === page ? 'page' : undefined} onClick={() => { setPage(p); setTalk(null); window.scrollTo(0, 0) }}>{t(p)}</button>
-            ))}
-          </nav>
-          {page === 'today' && <Home onStart={setSteps} onSpeak={(id) => { setTalk(id); setPage('speak') }} />}
-          {page === 'speak' && <Speak open={talk} onOpen={setTalk} />}
-          {page === 'words' && <Words />}
-          {page === 'book' && <Books />}
-          {page === 'progress' && <Progress />}
+          <header className="topbar">
+            <div className="track-switch" role="group" aria-label={t('language')}>
+              <button type="button" aria-pressed={track === 'zh'} onClick={() => setTrack('zh')}>
+                <span lang="zh-CN">中文</span>
+                <small>Chinese</small>
+              </button>
+              <button type="button" aria-pressed={track === 'en'} onClick={() => setTrack('en')}>
+                <span>English</span>
+                <small lang="zh-CN">英语</small>
+              </button>
+            </div>
+            {track === 'zh' && (
+              <nav className="nav">
+                {PAGES.map((p) => (
+                  <button type="button" key={p} className="nav-bi" aria-current={p === page ? 'page' : undefined} onClick={() => { setPage(p); setTalk(null); setChar(null); window.scrollTo(0, 0) }}>
+                    <span lang="zh-CN">{PAGE_ZH[p]}</span>
+                    <small>{t(p)}</small>
+                  </button>
+                ))}
+              </nav>
+            )}
+          </header>
+          {track === 'en' ? (
+            <English />
+          ) : (
+            <>
+              {page === 'today' && <Home onStart={setSteps} onSpeak={(id) => { setTalk(id); setPage('speak') }} />}
+              {page === 'speak' && <Speak open={talk} onOpen={setTalk} />}
+              {page === 'writing' && <Writing open={char} onOpen={setChar} />}
+              {page === 'words' && <Words onWrite={(c) => { setChar(c); setPage('writing') }} />}
+            </>
+          )}
         </div>
       )}
     </AppContext>

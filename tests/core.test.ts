@@ -13,6 +13,7 @@ const packs: Pack[] = LEVELS.map((n) => read(`hsk${n}.json`))
 const pack = mergePacks(packs)
 const dialogues: Dialogue[] = read('dialogues.json')
 const strokes: Record<string, StrokeData> = read('strokes.json')
+const BRITISH_ENGLISH = /\b(mum|colou?r(?<=our)\w*|favourite|neighbour\w*|travell\w*|cinema|football|trousers|supper|grey)\b/i
 const DAY = 86_400_000
 const T0 = new Date(2026, 11, 14, 20).getTime()
 let n = 0
@@ -158,7 +159,7 @@ test('recall ignores first answers and writing', () => {
 test('every example sentence has Vietnamese and American English', () => {
   for (const [id, s] of Object.entries(pack.sentences)) {
     assert.ok(s.vi && s.en, `${id} ${s.zh}`)
-    assert.ok(!/\b(mum|colou?r(?<=our)\w*|favourite|neighbour\w*|travell\w*|cinema|football|trousers|supper|grey)\b/i.test(s.en), `${id} ${s.en}`)
+    assert.ok(!BRITISH_ENGLISH.test(s.en), `${id} ${s.en}`)
   }
 })
 
@@ -195,3 +196,15 @@ test("levels 4-6 from the learner's decks fit the course", { skip: !existsSync(o
   // The first three levels must be the same course with or without the others.
   assert.deepEqual(buildPlan(course, new Map(), T0, limits), buildPlan(pack, new Map(), T0, limits))
 })
+
+// Keep this acceptance check strict while translations are in progress.
+for (const level of OWN_LEVELS) {
+  test(`personal HSK ${level}: every example has Vietnamese and American English`, { skip: !existsSync(ownFile(`hsk${level}.json`)) }, () => {
+    const own: Pack = JSON.parse(readFileSync(ownFile(`hsk${level}.json`), 'utf8'))
+    const sentences = Object.values(own.sentences)
+    const missing = sentences.filter((s) => !s.vi?.trim() || !s.en?.trim())
+    const british = sentences.filter((s) => s.en && BRITISH_ENGLISH.test(s.en))
+    assert.equal(missing.length + british.length, 0,
+      `HSK ${level}: ${missing.length}/${sentences.length} sentences need translations; ${british.length} have British English. Missing ids: ${missing.slice(0, 5).map((s) => s.id).join(', ')}. British ids: ${british.slice(0, 5).map((s) => s.id).join(', ')}`)
+  })
+}

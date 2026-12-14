@@ -1,21 +1,29 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { makeBackup, mergeReviews, readBackup } from '../lib/db'
 import { GATE, stats } from '../lib/stats'
 import { useApp } from './app-context'
-import { Days } from './Home'
+import { fetchEnglishSentences } from './EnglishTyping'
 
 const SOURCES = [
   ['HSK 考试大纲 (2025)', 'https://www.chinesetest.cn/syllabus', ''],
   ['CC-CEDICT', 'https://www.mdbg.net/chinese/dictionary?page=cc-cedict', 'CC BY-SA 4.0'],
   ['Tatoeba', 'https://tatoeba.org', 'CC BY 2.0 FR'],
+  ['CEFR-J Vocabulary Profile', 'https://github.com/openlanguageprofiles/olp-en-cefrj', 'CC BY-SA 4.0'],
   ['audio-cmn: Yue Tan, Chen Wang, Hugo Lopez', 'https://github.com/hugolpz/audio-cmn', 'CC BY-SA'],
   ['COERLL Chinese Dialogues: Wen-Hua Teng', 'https://coerll.utexas.edu/coerll/oer/chinese-dialogues-podcast/', 'CC BY 4.0'],
   ['Make Me a Hanzi', 'https://github.com/skishore/makemeahanzi', 'Arphic Public License'],
+  ['Zhi Mang Xing: The ZhiMangXing Project Authors', 'https://github.com/googlefonts/zhimangxing', 'SIL OFL 1.1'],
 ] as const
 
 export function Progress() {
   const { t, pack, reviews, settings, setSettings, reload } = useApp()
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null)
+  const [enAuthors, setEnAuthors] = useState<string[]>([])
+  useEffect(() => {
+    fetchEnglishSentences()
+      .then((list) => setEnAuthors([...new Set(list.map((s) => s.by).filter((a) => !!a && a !== '\\N'))].sort()))
+      .catch(() => { /* ignore if offline and not yet cached */ })
+  }, [])
   const s = stats(reviews, Date.now())
   const pct = (n: number) => `${Math.round(n * 100)}%`
   const authors = [...new Set(Object.values(pack.sentences).flatMap((x) => [x.by, x.enBy]))]
@@ -47,7 +55,7 @@ export function Progress() {
   )
 
   return (
-    <main className="progress">
+    <div className="progress">
       <section>
         <h2>{t('gate')}</h2>
         <dl className="gate">
@@ -62,7 +70,6 @@ export function Progress() {
             <dd className="aim">{t('target', pct(GATE.recall))}, {s.asked ? t('answers', s.asked) : t('noRecall')}</dd>
           </div>
         </dl>
-        <Days />
       </section>
       <section className="form">
         <h2>{t('settings')}</h2>
@@ -109,7 +116,8 @@ export function Progress() {
         </ul>
         <p className="authors">{t('translated')}</p>
         <p className="authors">Tatoeba: {authors.join(', ')}</p>
+        {enAuthors.length > 0 && <p className="authors">{t('tpAuthors')}: {enAuthors.join(', ')}</p>}
       </details>
-    </main>
+    </div>
   )
 }

@@ -1,5 +1,7 @@
 import { posLabel } from '../i18n'
+import { nuancesFor, type NuanceItem } from '../lib/nuances'
 import { accent, toneOf, wordPinyin } from '../lib/pinyin'
+import { sketchFor } from '../lib/sketches'
 import { speak } from '../lib/speech'
 import type { Sentence, Word } from '../lib/types'
 import { useApp } from './app-context'
@@ -109,15 +111,56 @@ export function Example({ s, focus }: { s: Sentence; focus: string }) {
   )
 }
 
+export function Sketch({ word }: { word: Word }) {
+  const def = sketchFor(word.hanzi)
+  if (!def) return null
+  return (
+    <figure className="sketch" aria-hidden="true">
+      <svg viewBox="0 0 80 64" dangerouslySetInnerHTML={{ __html: def.svg }} />
+    </figure>
+  )
+}
+
+function RichText({ text }: { text: string }) {
+  const parts = text.split(/(\*\*[^*]+\*\*)/g)
+  return <>{parts.map((p, i) => (p.startsWith('**') && p.endsWith('**') ? <strong key={i}>{p.slice(2, -2)}</strong> : p))}</>
+}
+
+export function NuanceCard({ item }: { item: NuanceItem }) {
+  const { t, settings } = useApp()
+  const lang = settings.lang
+  const tagKey = item.kind === 'zh' ? 'zhConfusable' : item.kind === 'en-phrasal' ? 'enPhrasal' : 'enConfusable'
+  const trap = lang === 'vi' ? item.looksLikeVi : item.looksLikeEn
+  return (
+    <div className={`nuance-item ${item.kind}`}>
+      <div className="nuance-head">
+        <span className="nuance-tag">{t(tagKey)}</span>
+        <strong className="nuance-term">{item.title}</strong>
+      </div>
+      {trap && <p className="nuance-trap">{trap}</p>}
+      <p className="nuance-body"><RichText text={lang === 'vi' ? item.vi : item.en} /></p>
+      <p className="nuance-ex">{item.example}</p>
+    </div>
+  )
+}
+
 export function Meaning({ word }: { word: Word }) {
   const { t, pack, settings } = useApp()
+  const nuances = nuancesFor(word)
   return (
     <div className="meaning">
+      <Sketch word={word} />
       {glosses(word, settings.lang).map(([lang, g], i) => <p key={lang} className={i ? 'gloss second' : 'gloss'} lang={lang}>{g.join('; ')}</p>)}
       <Pos word={word} lang={settings.lang} />
       {word.sentences.length ? (
         <ul className="examples">{word.sentences.map((id) => <Example key={id} s={pack.sentences[id]} focus={word.hanzi} />)}</ul>
       ) : <p className="note">{t('noSentence')}</p>}
+      {nuances.length > 0 && (
+        <aside className="nuance-box" aria-label={t('nuanceTitle')}>
+          <p className="nuance-box-title">{t('nuanceTitle')}</p>
+          {nuances.map((item) => <NuanceCard key={item.id} item={item} />)}
+        </aside>
+      )}
     </div>
   )
 }

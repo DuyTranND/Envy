@@ -13,8 +13,11 @@
   },
   "dependencies": {
     "@fontsource/be-vietnam-pro": "^5.3.1",
+    "@fontsource/zhi-mang-xing": "^5.3.1",
+    "@google/genai": "^3.9.0",
     "hanzi-writer": "^3.7.3",
     "idb": "^8.0.4",
+    "msedge-tts": "^2.1.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "ts-fsrs": "^6.0.1"

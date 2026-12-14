@@ -1,7 +1,9 @@
 import HanziWriter from 'hanzi-writer'
 import { useEffect, useRef, useState } from 'react'
+import { explain, type Path } from '../lib/strokes'
 import { useApp } from './app-context'
 import { Gloss, Listen, Pinyin, Square } from './Hanzi'
+import { faultText } from './Pad'
 
 type Stage = 'watch' | 'trace' | 'blank' | 'done'
 
@@ -13,6 +15,8 @@ export function Write({ char, wordId, guided, onDone }: {
   const writer = useRef<HanziWriter | null>(null)
   const [stage, setStage] = useState<Stage>(guided ? 'watch' : 'blank')
   const [mistakes, setMistakes] = useState(0)
+  /** What was wrong with the stroke just refused. */
+  const [why, setWhy] = useState('')
   const word = wordId ? byId.get(wordId) : undefined
 
   useEffect(() => {
@@ -35,6 +39,7 @@ export function Write({ char, wordId, guided, onDone }: {
     const w = writer.current
     if (!w) return
     let live = true
+    setWhy('')
     if (stage === 'watch') {
       void w.showOutline()
       void w.animateCharacter()
@@ -43,6 +48,13 @@ export function Write({ char, wordId, guided, onDone }: {
       void (stage === 'trace' ? w.showOutline({ duration: 0 }) : w.hideOutline({ duration: 0 }))
       void w.quiz({
         showHintAfterMisses: stage === 'trace' ? 1 : 3,
+        onCorrectStroke: () => live && setWhy(''),
+        onMistake: ({ strokeNum, drawnPath }) => {
+          if (!live) return
+          const f = explain(drawnPath.points.map((p) => [p.x, p.y]), strokes[char].medians as Path[], strokeNum)
+          setWhy(f.kind === 'order' ? t('fOrderNow', f.n, f.at) : faultText(t, f, strokes[char]))
+          if (f.kind === 'order') void w.highlightStroke(strokeNum)
+        },
         onComplete: ({ totalMistakes }) => {
           if (!live) return
           if (stage === 'trace') setTimeout(() => live && setStage('blank'), 700)
@@ -51,11 +63,13 @@ export function Write({ char, wordId, guided, onDone }: {
       })
     }
     return () => { live = false; if (stage === 'trace' || stage === 'blank') w.cancelQuiz() }
-  }, [stage])
+  }, [stage, char, strokes, t])
 
   useEffect(() => {
     const key = (e: KeyboardEvent) => {
       if (e.code !== 'Space' && e.code !== 'Enter') return
+      // A focused button or field keeps its own keys.
+      if (e.target instanceof Element && e.target.closest('button, input')) return
       if (stage === 'watch') { e.preventDefault(); setStage('trace') }
       if (stage === 'done') { e.preventDefault(); onDone(mistakes) }
     }
@@ -77,6 +91,7 @@ export function Write({ char, wordId, guided, onDone }: {
         )}
       </header>
       <div className="pad"><Square><div ref={box} className="ink" /></Square></div>
+      {(stage === 'trace' || stage === 'blank') && <p className="why" role="status">{why}</p>}
       <footer className="actions">
         {stage === 'watch' && <>
           <button type="button" className="ghost" onClick={() => void writer.current?.animateCharacter()}>{t('replay')}</button>

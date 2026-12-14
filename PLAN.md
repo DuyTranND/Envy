@@ -67,7 +67,7 @@ Ghép đề cương mới với từ điển CC-CEDICT, câu Tatoeba có bản d
 | 7-9 | 5.562 | 1.137 (20%) | 2.571 (46%) | 45 tháng |
 
 - HSK 1-3 đủ data để làm ngay. Từ HSK 4 thiếu câu ví dụ nhiều, phải tìm thêm nguồn.
-- **HSK 4-6 bản tự học (14/12/2026):** nghĩa tiếng Việt và ví dụ lấy nguyên văn từ bộ thẻ Anki ở `E:\X_Others\Data\Hanzi`, tạo bằng `python scripts/build_personal.py "E:/X_Others/Data/Hanzi"`, nằm trong `personal/content`. Mọi từ HSK 1-6 đều có nghĩa Trung, Việt, Anh; khoảng 1.000 từ thiếu, sai hoặc lệch nghĩa được sửa trong `scripts/meaning_fixes.txt`. 4.176 từ có ví dụ. Nghĩa tiếng Việt của HSK 1-3 cũng lấy từ bộ thẻ này (`personal/content/vi.json`). Còn thiếu: 6.992/7.816 câu ví dụ HSK 4-6 chưa có tiếng Việt. 70 hội thoại (548 câu) đã được AI (Claude) dịch sang tiếng Việt và sửa 341 câu tiếng Anh, nằm trong `scripts/dialogue_translations.txt`. Bộ thẻ không ghi quyền sử dụng nên không đưa vào bản bán. Bản bán vẫn chỉ có HSK 1-3, muốn bán cấp 4-6 thì phải có nguồn khác.
+- **HSK 4-6 bản tự học (14/12/2026):** nghĩa tiếng Việt và ví dụ lấy nguyên văn từ bộ thẻ Anki ở `E:\X_Others\Data\Hanzi`, tạo bằng `python scripts/build_personal.py "E:/X_Others/Data/Hanzi"`, nằm trong `personal/content`. Mọi từ HSK 1-6 đều có nghĩa Trung, Việt, Anh; khoảng 1.000 từ thiếu, sai hoặc lệch nghĩa được sửa trong `scripts/meaning_fixes.txt`. 4.176 từ có ví dụ. Nghĩa tiếng Việt của HSK 1-3 cũng lấy từ bộ thẻ này (`personal/content/vi.json`). 7.804/7.816 câu ví dụ HSK 4-6 thiếu tiếng Việt hoặc tiếng Anh đã được AI dịch đủ (6.992 câu tiếng Việt, 6.006 câu tiếng Anh mới và 347 câu tiếng Anh sửa lại theo Anh-Mỹ), nằm ở `personal/translations`. 70 hội thoại (548 câu) đã được AI (Claude) dịch sang tiếng Việt và sửa 341 câu tiếng Anh, nằm trong `scripts/dialogue_translations.txt`. Bộ thẻ không ghi quyền sử dụng nên không đưa vào bản bán. Bản bán vẫn chỉ có HSK 1-3, muốn bán cấp 4-6 thì phải có nguồn khác.
 - Nghĩa tự lấy từ từ điển hay sai nghĩa thường dùng. HSK 1 đã phải chọn lại nghĩa cho từng từ, các cấp sau cũng phải làm vậy.
 
 ### Data cho phần luyện nói
@@ -117,7 +117,8 @@ Các ngưỡng trên là mức tôi đề xuất, không phải chuẩn ngành.
 - **Nội dung:** script tự tải và ghép nguồn thành các gói theo cấp độ. Mỗi mục lưu nguồn, tác giả, giấy phép và cờ "được bán". Bản thương mại tự loại mục không có cờ này.
 - **Học:** mỗi lượt ôn được ghi thành một sự kiện có mã riêng, để sau này đồng bộ nhiều máy mà không mất dữ liệu.
 - **AI (giai đoạn 3):** đi qua máy chủ riêng để giấu khóa API và đếm lượt dùng. Phần nói và phần chấm tách riêng để đổi nhà cung cấp được.
-- **Viết chữ:** Hanzi Writer so với nét mẫu. Không cần model nhận diện.
+- **Viết chữ:** Hanzi Writer so với nét mẫu. Không cần model nhận diện. Trang Luyện viết (đã làm) có từng nét, viết cả chữ rồi chấm, viết nhanh có đo giờ, cạnh bên phải là hành thư. App tự báo sai thứ tự, ngược chiều, thiếu, thừa và nối nét (`src/lib/strokes.ts`). Hành thư chỉ có chữ mẫu từ font Zhi Mang Xing (OFL), không chấm thứ tự vì chưa có dữ liệu mở.
+- **Luyện viết tiếng Anh:** thêm vào trang Luyện viết với 3 cách tập (nghe rồi gõ, dịch từ câu HSK 1-3, gõ nhanh đo từ/phút và độ chính xác), chấm bằng phép căn chỉnh từ trong `src/lib/typing.ts`, dùng 1.200 câu Tatoeba (`public/content/english.json`) và lưu riêng ở `twotongues.typing`.
 
 ## 7. Chi phí
 
